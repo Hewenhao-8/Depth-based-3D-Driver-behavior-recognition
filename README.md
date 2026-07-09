@@ -5,5 +5,3 @@ This repository presents a unified framework for depth-camera-based 3D driver sk
 https://github.com/user-attachments/assets/33d21fec-7a8f-4166-984b-2019bd027fa2
 
 
-
-https://github.com/user-attachments/assets/c980f639-d26d-476d-92e1-a04733c67384
